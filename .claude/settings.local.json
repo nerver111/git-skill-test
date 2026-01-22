@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git checkout:*)",
+      "Skill(git)",
+      "Skill(git:*)"
+    ]
+  }
+}
