@@ -8,3 +8,7 @@
 2. 添加新文件
 3. 提交更改
 4. 查看状态
+
+## Commit Changes 演示
+
+本次更新演示了如何使用 git skill 进行 Commit Changes 操作。
